@@ -15,7 +15,9 @@ Y axis is 0 to 1, as in minimum and maximum value for LD - R^2. When *wavy lines
 
 **A:** Data from ENCODE project, see links for more info.
  - Histone - https://github.com/oncogenetics/LocusExplorer/tree/master/Data/wgEncodeBroadHistone
+
 http://genome-euro.ucsc.edu/cgi-bin/hgTrackUi?hgsid=209730420_hvKa8YLni4ekR6rt9w1cSuGABF1Y&c=chr7&g=wgEncodeRegMarkH3k27ac
 
  - DNaseI - https://github.com/oncogenetics/LocusExplorer/tree/master/Data/wgEncodeRegDnaseClustered
+
 http://genome-euro.ucsc.edu/cgi-bin/hgTrackUi?hgsid=209730420_hvKa8YLni4ekR6rt9w1cSuGABF1Y&c=chr7&g=wgEncodeRegDnaseClustered
