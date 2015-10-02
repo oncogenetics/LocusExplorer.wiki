@@ -1,4 +1,4 @@
-### Q1. Can you tell me the naming convention for the genomic features?   
+#### Q1. Can you tell me the naming convention for the genomic features?   
 I don’t know what uc031tcg.1 is (but I do understand PCAT1, I think that naming convention is RefSeq, are the others also?).
 
 **A:** I am trying to re-build gene symbols by collapsing transcripts into genes, when transcripts do not overlap with gene symbols, they get named as transcript names – in this case something like uc031tcg.1 – this is UCSC ID.
