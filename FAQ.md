@@ -19,6 +19,8 @@ if("LDSmooth" %in% input$ShowHideTracks) {
                 method="loess",se=FALSE)}
 ```
 
+See [Manhattan.R](https://github.com/oncogenetics/LocusExplorer/blob/master/Source/Manhattan.R).
+
 #### Q3. Can you tell me what is included (maybe even just the data source) for the histone and DNase panels, and what the colour interpretation is for the histone panel?
 
 **A:** Data from ENCODE project, see links for more info.
