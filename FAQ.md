@@ -11,6 +11,14 @@ So far I am using this sentence: “The colored lines spanning the plotting regi
 
 Y axis is 0 to 1, as in minimum and maximum value for LD - R^2. When *wavy lines* have similar shape, we can safely assume, those SNPs are the same signal. There is also an “R^2” track, the darker the lines the higher the LD, this track also helps visually see how hit SNPs overlap.
 
+```R
+# LD smooth per hit SNP - optional
+if("LDSmooth" %in% input$ShowHideTracks) {
+  gg_out <- gg_out +
+    geom_smooth(data=plotDatLD(),aes(x=BP,y=R2_Adj,col=LDSmoothCol),
+                method="loess",se=FALSE)}
+```
+
 #### Q3. Can you tell me what is included (maybe even just the data source) for the histone and DNase panels, and what the colour interpretation is for the histone panel?
 
 **A:** Data from ENCODE project, see links for more info.
