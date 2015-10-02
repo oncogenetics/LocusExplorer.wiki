@@ -13,7 +13,7 @@ Y axis is 0 to 1, as in minimum and maximum value for LD - R^2. When *wavy lines
 
 #### Q3. Can you tell me what is included (maybe even just the data source) for the histone and DNase panels, and what the colour interpretation is for the histone panel?
 
-**A:**
+**A:** Data from ENCODE project, see links for more info.
  - Histone - https://github.com/oncogenetics/LocusExplorer/tree/master/Data/wgEncodeBroadHistone
 http://genome-euro.ucsc.edu/cgi-bin/hgTrackUi?hgsid=209730420_hvKa8YLni4ekR6rt9w1cSuGABF1Y&c=chr7&g=wgEncodeRegMarkH3k27ac
 
